@@ -1,6 +1,6 @@
 {
   "$source": "https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions",
-  "$updated": "2026-11-16T18:58:50.706Z",
+  "$updated": "2026-11-23T20:38:52.011Z",
   "contexts": [
     {
       "context": "github.event.issue.title",

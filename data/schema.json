@@ -1,6 +1,6 @@
 {
   "$source": "https://json.schemastore.org/github-workflow.json",
-  "$updated": "2026-11-16T18:58:50.660Z",
+  "$updated": "2026-11-23T20:38:51.949Z",
   "permissions": [
     "actions",
     "artifact-metadata",
@@ -93,6 +93,9 @@
       "event": "gollum"
     },
     {
+      "event": "image_version"
+    },
+    {
       "event": "issue_comment",
       "types": [
         "created",
@@ -122,7 +125,8 @@
         "typed",
         "untyped",
         "field_added",
-        "field_removed"
+        "field_removed",
+        "status_changed"
       ]
     },
     {
@@ -278,6 +282,10 @@
     ],
     "fork": [],
     "gollum": [],
+    "image_version": [
+      "names",
+      "versions"
+    ],
     "issue_comment": [
       "types"
     ],
