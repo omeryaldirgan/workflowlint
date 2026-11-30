@@ -1,6 +1,6 @@
 {
   "$source": "GitHub Action repositories (action.yml)",
-  "$updated": "2026-11-23T20:38:58.882Z",
+  "$updated": "2026-11-30T21:43:46.331Z",
   "actions": {
     "actions/checkout": {
       "name": "Checkout",
@@ -102,6 +102,10 @@
         },
         "check-latest": {
           "description": "Set this option if you want the action to check for the latest available version that satisfies the version spec.",
+          "default": "false"
+        },
+        "allow-alpha": {
+          "description": "Allow alpha releases when no stable release matches the version spec.",
           "default": "false"
         },
         "registry-url": {
@@ -2980,7 +2984,7 @@
           "required": false
         },
         "files": {
-          "description": "Newline-delimited list of path globs for asset files to upload. Escape glob metacharacters when matching literal filenames that contain them. `~/...` expands to the runner home directory. On Windows, both \\\\ and / path separators are accepted. GitHub may normalize raw asset filenames that contain special characters; the action restores the asset label when possible, but the final download name remains GitHub-controlled.",
+          "description": "Newline-delimited list of path globs for asset files to upload. Overlapping globs upload each matched path once. Asset-only runs do not update release metadata. Escape glob metacharacters when matching literal filenames that contain them. `~/...` expands to the runner home directory. On Windows, both \\\\ and / path separators are accepted. GitHub may normalize raw asset filenames that contain special characters; the action restores the asset label when possible, but the final download name remains GitHub-controlled.",
           "required": false
         },
         "working_directory": {
@@ -3006,7 +3010,7 @@
           "default": "${{ github.token }}"
         },
         "target_commitish": {
-          "description": "Commitish value that determines where the Git tag is created from. Can be any branch or commit SHA. When creating a new tag for an older commit, `github.token` may not have permission to create the ref; use a PAT or another token with sufficient contents permissions if you hit 403 `Resource not accessible by integration`.",
+          "description": "Commitish value that determines where the Git tag is created from. Can be any branch or commit SHA. Updates do not resend an unchanged target. When creating a new tag for an older commit, `github.token` may not have permission to create the ref; use a PAT or another token with sufficient contents permissions if you hit 403 `Resource not accessible by integration`.",
           "required": false
         },
         "discussion_category_name": {
@@ -3014,7 +3018,7 @@
           "required": false
         },
         "generate_release_notes": {
-          "description": "Whether to automatically generate the name and body for this release. If name is specified, the specified name will be used; otherwise, a name will be automatically generated. If body is specified, the body will be pre-pended to the automatically generated notes.",
+          "description": "Whether to automatically generate the name and body for this release. If name is specified, the specified name will be used; otherwise, a name will be automatically generated. If body is specified, the body will be pre-pended to the automatically generated notes. On reruns, existing text is replaced unless append_body is true.",
           "required": false
         },
         "previous_tag": {

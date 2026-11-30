@@ -1,13 +1,11 @@
 {
   "$source": "https://github.com/actions/runner-images",
-  "$updated": "2026-11-23T20:38:52.010Z",
+  "$updated": "2026-11-30T21:43:31.058Z",
   "runners": [
     "arm",
     "arm64",
     "linux",
     "macos",
-    "macos-14",
-    "macos-14-Readme",
     "macos-14-large",
     "macos-14-xlarge",
     "macos-15",
