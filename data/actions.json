@@ -1,6 +1,6 @@
 {
   "$source": "GitHub Action repositories (action.yml)",
-  "$updated": "2026-11-30T21:43:46.331Z",
+  "$updated": "2026-12-07T22:12:50.945Z",
   "actions": {
     "actions/checkout": {
       "name": "Checkout",
@@ -2888,7 +2888,7 @@
         "version": {
           "description": "Trivy version to use",
           "required": false,
-          "default": "v0.76.2"
+          "default": "v0.77.0"
         },
         "cache": {
           "description": "Used to specify whether caching is needed. Set to false, if you would like to disable caching.",
