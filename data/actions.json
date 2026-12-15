@@ -1,6 +1,6 @@
 {
   "$source": "GitHub Action repositories (action.yml)",
-  "$updated": "2026-12-07T22:12:50.945Z",
+  "$updated": "2026-12-15T05:46:56.587Z",
   "actions": {
     "actions/checkout": {
       "name": "Checkout",
@@ -2956,7 +2956,7 @@
       "name": "",
       "inputs": {
         "body": {
-          "description": "Note-worthy description of changes in release",
+          "description": "Release description. Combined notes longer than 125,000 Unicode code points are truncated with a warning.",
           "required": false
         },
         "body_path": {
@@ -2980,7 +2980,7 @@
           "required": false
         },
         "preserve_order": {
-          "description": "Upload artifacts sequentially in the provided order. This does not control the final display order GitHub uses for release assets.",
+          "description": "Upload artifacts one at a time in the provided order instead of using bounded parallel uploads. This does not control the final display order GitHub uses for release assets.",
           "required": false
         },
         "files": {
@@ -2992,7 +2992,7 @@
           "required": false
         },
         "overwrite_files": {
-          "description": "Overwrite existing files with the same name. Defaults to true",
+          "description": "Overwrite existing files with the same name. Defaults to true. Conflicting local names and ambiguous replacement targets fail. A display label alone never authorizes deletion. Immutable releases allow skipping existing assets, not adding or replacing them. Up to eight replacements can be unresolved per invocation; there is no rollback. Upload IDs and available SHA-256 digests are checked before publishing a draft.",
           "required": false,
           "default": "true"
         },

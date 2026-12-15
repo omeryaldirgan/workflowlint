@@ -1,6 +1,6 @@
 {
   "$source": "https://github.com/actions/runner-images",
-  "$updated": "2026-12-07T22:12:36.726Z",
+  "$updated": "2026-12-15T05:46:42.861Z",
   "runners": [
     "arm",
     "arm64",

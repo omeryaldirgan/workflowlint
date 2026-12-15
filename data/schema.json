@@ -1,6 +1,6 @@
 {
   "$source": "https://json.schemastore.org/github-workflow.json",
-  "$updated": "2026-12-07T22:12:36.610Z",
+  "$updated": "2026-12-15T05:46:42.812Z",
   "permissions": [
     "actions",
     "artifact-metadata",
